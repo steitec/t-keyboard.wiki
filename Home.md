@@ -1,23 +1,23 @@
 # T-Keyboard
 
-T-Keyboard ist eine **Ersatz-Firmware für den Tastatur-Controller (ESP32-C3) des LilyGO T-Deck**.
-Für Meshtastic und alle anderen Programme verhält sie sich wie die Original-Firmware von LilyGO.
-Eigene Apps bekommen zusätzliche Befehle:
+T-Keyboard is a **replacement firmware for the keyboard controller (ESP32-C3) of the LilyGO T-Deck**.
+For Meshtastic and every other program it behaves like LilyGO's original firmware. Your own apps
+get additional commands:
 
-- **Schlafen / Aufwachen** der Tastaturbeleuchtung (`0x05` / `0x06`): Die App schaltet das Licht
-  zusammen mit dem Bildschirm aus und wieder ein, die Tastatur merkt sich die Helligkeit.
-- **Ereignismodus** (`0x07`): Drücken und Loslassen jeder Taste, auch mehrere gleichzeitig –
-  z. B. für Spiele im C64-Emulator [t-64](https://github.com/steitec/t-64).
-- **Versionsabfrage** (`0x08`): Apps erkennen die neue Firmware und bleiben sonst beim alten Verhalten.
-- **Entprellung und Warteschlange:** Beim schnellen Tippen geht kein Zeichen mehr verloren.
+- **Sleep / wake** for the keyboard backlight (`0x05` / `0x06`): the app switches the light off and
+  on together with the screen, the keyboard remembers the brightness.
+- **Event mode** (`0x07`): press and release of every key, also several at once – e.g. for games in
+  the C64 emulator [t-64](https://github.com/steitec/t-64).
+- **Version query** (`0x08`): apps detect the new firmware and otherwise keep the old behaviour.
+- **Debouncing and a queue:** no character is lost when typing fast.
 
-> **Status:** Die Firmware ist auf dem PC vollständig getestet, aber noch nicht auf dem Gerät.
-> Vor dem Flashen unbedingt die Original-Firmware sichern (siehe [[Installation]]).
+> **Status:** the firmware is fully tested on the PC, but not yet on the device.
+> Back up the original firmware before flashing (see [[Installation]]).
 
-## Seiten
+## Pages
 
-- [[Installation]] – Verkabelung, Original sichern, Flashen, zurück zum Original
-- [[Protokoll]] – alle I2C-Befehle, Ereignisse, Tastennummern, Beispielcode für Apps
-- [[Prüfen am Gerät|Pruefen-am-Geraet]] – das S3-Testprogramm
-- [[Entwicklung]] – Aufbau, Tests, Bauen
+- [[Installation]] – wiring, backing up the original, flashing, going back to the original
+- [[Protocol]] – all I2C commands, events, key numbers, example code for apps
+- [[Testing on the device|Testing-on-the-device]] – the S3 test program
+- [[Development]] – layout, tests, building
 - [[Changelog]]
