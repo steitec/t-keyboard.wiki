@@ -18,6 +18,7 @@ get additional commands:
 
 - [[Installation]] – wiring, backing up the original, flashing, going back to the original
 - [[Protocol]] – all I2C commands, events, key numbers, example code for apps
+- [[Using it in your app|Using-it-in-your-app]] – a driver for your app that also works with the original firmware
 - [[Testing on the device|Testing-on-the-device]] – the S3 test program
 - [[Development]] – layout, tests, building
 - [[Changelog]]
