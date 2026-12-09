@@ -4,17 +4,31 @@ we ran into and how we got past them. [[Installation]] is the short version.
 > ## ⚠ Antenna warning – read this first
 >
 > To get at the keyboard header you have to open the T-Deck, and for that the **LoRa antenna has to
-> be unplugged**. Normally the T-Deck must **never be switched on without its antenna**: if the
-> firmware on the S3 transmits over LoRa (Meshtastic does, for example right after booting), the
-> radio's transmitter can be damaged.
+> be unplugged**. The T-Deck must **never be switched on without its antenna**: if the firmware on
+> the S3 transmits over LoRa (Meshtastic does, for example right after booting), the transmitter of
+> the SX1262 LoRa chip is damaged.
 >
-> We were lucky: our T-Deck booted into [t-64](https://github.com/steitec/t-64), which does not use
-> LoRa, and not into Meshtastic. Before you switch the opened T-Deck on, make sure it boots a
-> firmware that **does not transmit**, or connect the antenna again first.
+> **This happened to us. The SX1262 of our T-Deck is defective.** During flashing the T-Deck was
+> switched on several times while the antenna was unplugged. We first thought everything was
+> fine, because Meshtastic still exchanged messages with a second Meshtastic device lying right
+> next to it. With the second device switched off, the T-Deck finds **no nodes at all**; before
+> the conversion it saw **more than 100 nodes** at the same location.
+>
+> So:
+>
+> - **Connect the antenna before every power-on**, whatever firmware you think will boot. Do not
+>   rely on the S3 booting a firmware that does not transmit (a boot loader may start the last app,
+>   an app may fall back to Meshtastic, ...). If the antenna cannot stay connected while the case is
+>   open, put a 50 Ω dummy load on the antenna connector.
+> - **A test next to a second Meshtastic device proves nothing about the radio**: a damaged
+>   receiver still hears a transmitter a few centimetres away. Check the radio with the second
+>   device switched off, and compare the number of nodes with the number before opening the T-Deck.
+> - The keyboard firmware itself has nothing to do with this; only the radio is affected.
 
 ## What we used
 
-- LilyGO T-Deck, opened, **battery unplugged**, LoRa antenna unplugged (see the warning above)
+- LilyGO T-Deck, opened, **battery unplugged**. Our LoRa antenna was unplugged – **that destroyed
+  the radio**, see the warning above. Keep the antenna (or a 50 Ω dummy load) connected.
 - USB-TTL adapter with a CP2102 (pins 3V3, TXD, RXD, GND, +5V; no DTR/RTS, no level jumper).
   `lsusb` shows `10c4:ea60 Silicon Labs CP210x UART Bridge`, Linux names it `/dev/ttyUSB0`.
 - Thin wires, soldered to the keyboard header
@@ -186,8 +200,12 @@ banners and garbage. This is harmless, but do not leave it like that for long.
 ## Step 9 – test, then close the T-Deck
 
 What we checked: every key, ALT+B (backlight), ALT+2 (F2 in t-64), fast typing, several keys at
-once, Meshtastic with the original protocol. See [[Testing on the device|Testing-on-the-device]]
-for the S3 test program.
+once, Meshtastic with the original protocol (keyboard detection and typing). See
+[[Testing on the device|Testing-on-the-device]] for the S3 test program.
+
+That Meshtastic test only covered the keyboard. It did **not** show that the LoRa radio was
+broken, because a second Meshtastic device was lying next to the T-Deck (see the antenna warning
+above). Check the radio separately, with no other node nearby.
 
 Then desolder the wires (IO09 must be left free), **plug the antenna back in before switching on
 again**, and close the T-Deck.

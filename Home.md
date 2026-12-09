@@ -12,8 +12,12 @@ get additional commands:
 - **Debouncing and a queue:** no character is lost when typing fast.
 
 > **Status:** version 0.1.0 is tested on the PC and on the device (all keys, backlight, event mode
-> in t-64, Meshtastic). Back up the original firmware before flashing (see [[Installation]]), and
-> mind the antenna warning in [[Flashing step by step|Flashing-step-by-step]].
+> in t-64, keyboard in Meshtastic). Back up the original firmware before flashing (see
+> [[Installation]]).
+
+> **⚠ Antenna warning:** never switch the opened T-Deck on without its LoRa antenna. Our T-Deck
+> was switched on without antenna while flashing, and its **SX1262 LoRa radio is defective** since
+> then. See [[Flashing step by step|Flashing-step-by-step]].
 
 ## Pages
 
