@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Installation]]
+- [[Flashing step by step|Flashing-step-by-step]]
 - [[Protocol]]
 - [[Using it in your app|Using-it-in-your-app]]
 - [[Testing on the device|Testing-on-the-device]]

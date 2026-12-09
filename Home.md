@@ -11,12 +11,14 @@ get additional commands:
 - **Version query** (`0x08`): apps detect the new firmware and otherwise keep the old behaviour.
 - **Debouncing and a queue:** no character is lost when typing fast.
 
-> **Status:** the firmware is fully tested on the PC, but not yet on the device.
-> Back up the original firmware before flashing (see [[Installation]]).
+> **Status:** version 0.1.0 is tested on the PC and on the device (all keys, backlight, event mode
+> in t-64, Meshtastic). Back up the original firmware before flashing (see [[Installation]]), and
+> mind the antenna warning in [[Flashing step by step|Flashing-step-by-step]].
 
 ## Pages
 
 - [[Installation]] – wiring, backing up the original, flashing, going back to the original
+- [[Flashing step by step|Flashing-step-by-step]] – exactly how we flashed it the first time, with pitfalls
 - [[Protocol]] – all I2C commands, events, key numbers, example code for apps
 - [[Using it in your app|Using-it-in-your-app]] – a driver for your app that also works with the original firmware
 - [[Testing on the device|Testing-on-the-device]] – the S3 test program

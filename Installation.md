@@ -1,5 +1,11 @@
 The keyboard has its own ESP32-C3. It is flashed **over serial**, because its USB pins
-(GPIO18/19) are used as keyboard rows.
+(GPIO18/19) are used as keyboard rows. [[Flashing step by step|Flashing-step-by-step]] describes
+exactly how we did it the first time, including the problems we ran into.
+
+> **⚠ Antenna:** opening the T-Deck means unplugging the LoRa antenna. Never switch the T-Deck on
+> without its antenna while a firmware that transmits over LoRa (e.g. Meshtastic) can boot – the
+> radio can be damaged. Make sure it boots a firmware that does not transmit, or plug the antenna
+> back in first.
 
 ## What you need
 
@@ -76,7 +82,14 @@ The first byte of a good backup is `0xE9`.
 
 ## 2. Flash T-Keyboard
 
-From source (see [[Development]]), with the C3 in boot mode:
+With the C3 in boot mode, either the single image from the
+[latest release](https://github.com/steitec/t-keyboard/releases):
+
+```
+$ESPTOOL write_flash 0x0 t-keyboard-0.1.0-full.bin
+```
+
+or from source (see [[Development]]):
 
 ```
 pio run -e c3
