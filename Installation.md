@@ -2,10 +2,12 @@ The keyboard has its own ESP32-C3. It is flashed **over serial**, because its US
 (GPIO18/19) are used as keyboard rows. [[Flashing step by step|Flashing-step-by-step]] describes
 exactly how we did it the first time, including the problems we ran into.
 
-> **⚠ Antenna:** opening the T-Deck means unplugging the LoRa antenna. **Never switch the T-Deck
-> on without its antenna** (or a 50 Ω dummy load) – if a firmware transmits over LoRa (e.g.
-> Meshtastic), the SX1262 is damaged. This happened to us while flashing: our T-Deck's LoRa radio
-> is defective since then. Details in [[Flashing step by step|Flashing-step-by-step]].
+> **⚠ Antenna: plug the LoRa antenna back in before flashing.** Opening the T-Deck means
+> unplugging the antenna, but flashing needs the T-Deck switched on, and the S3 keeps running its
+> own firmware meanwhile. If it transmits over LoRa (e.g. Meshtastic), the SX1262 is damaged. So the
+> antenna (or a 50 Ω dummy load) must be connected **whenever the T-Deck has power – also while
+> flashing with the case open**. This happened to us: our T-Deck's LoRa radio is defective since
+> then. Details in [[Flashing step by step|Flashing-step-by-step]].
 
 ## What you need
 

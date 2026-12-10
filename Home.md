@@ -17,9 +17,10 @@ All differences at a glance: [[Comparison with the original|Comparison-with-the-
 > in t-64, keyboard in Meshtastic). Back up the original firmware before flashing (see
 > [[Installation]]).
 
-> **⚠ Antenna warning:** never switch the opened T-Deck on without its LoRa antenna. Our T-Deck
-> was switched on without antenna while flashing, and its **SX1262 LoRa radio is defective** since
-> then. See [[Flashing step by step|Flashing-step-by-step]].
+> **⚠ Antenna warning:** the LoRa antenna is unplugged to open the T-Deck – **plug it back in before
+> flashing**. Flashing needs the T-Deck switched on, so the antenna must be connected whenever it
+> has power, also with the case open. Our T-Deck was flashed without antenna, and its **SX1262
+> LoRa radio is defective** since then. See [[Flashing step by step|Flashing-step-by-step]].
 
 ## Pages
 
