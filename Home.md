@@ -11,6 +11,8 @@ get additional commands:
 - **Version query** (`0x08`): apps detect the new firmware and otherwise keep the old behaviour.
 - **Debouncing and a queue:** no character is lost when typing fast.
 
+All differences at a glance: [[Comparison with the original|Comparison-with-the-original]].
+
 > **Status:** version 0.1.0 is tested on the PC and on the device (all keys, backlight, event mode
 > in t-64, keyboard in Meshtastic). Back up the original firmware before flashing (see
 > [[Installation]]).
@@ -21,6 +23,7 @@ get additional commands:
 
 ## Pages
 
+- [[Comparison with the original|Comparison-with-the-original]] – what T-Keyboard does better, at a glance
 - [[Installation]] – wiring, backing up the original, flashing, going back to the original
 - [[Flashing step by step|Flashing-step-by-step]] – exactly how we flashed it the first time, with pitfalls
 - [[Protocol]] – all I2C commands, events, key numbers, example code for apps

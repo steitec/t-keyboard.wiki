@@ -1,6 +1,7 @@
 **T-Keyboard**
 
 - [[Home]]
+- [[Comparison with the original|Comparison-with-the-original]]
 - [[Installation]]
 - [[Flashing step by step|Flashing-step-by-step]]
 - [[Protocol]]
