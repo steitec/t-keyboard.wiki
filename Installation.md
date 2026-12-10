@@ -18,7 +18,8 @@ exactly how we did it the first time, including the problems we ran into.
 
 ## Wiring
 
-The keyboard header is labelled TX(21), RX(20), IO09(Boot), RST, GND, VCC.
+The connections have **no labels** on the board. They are on the right-hand side, below the
+microphone, in this order from top to bottom: TX(21), RX(20), IO09(Boot), RST, GND, VCC.
 
 | Adapter | Keyboard header |
 |---|---|

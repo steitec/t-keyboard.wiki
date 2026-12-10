@@ -38,7 +38,8 @@ we ran into and how we got past them. [[Installation]] is the short version.
 - Thin wires, soldered to the keyboard header
 - A Linux PC with PlatformIO (its esptool, v4.5.1, is used below), user in group `dialout`
 
-The keyboard header is labelled **TX(21), RX(20), IO09(Boot), RST, GND, VCC**.
+The connections have **no labels** on the board. They are on the right-hand side, below the
+microphone, in this order from top to bottom: **TX(21), RX(20), IO09(Boot), RST, GND, VCC**.
 
 ## Step 1 – check the adapter's logic level
 
